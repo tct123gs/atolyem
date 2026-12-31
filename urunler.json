@@ -2,6 +2,42 @@
   "whatsapp": "905061522468",
   "urunler": [
     {
+      "id": "hareketli-altlik",
+      "ad": "Hareketli kupa altlığı",
+      "kategori": "Bardak altlığı",
+      "renk": "Mor-mavi silk",
+      "not": "Kupayı koyunca etrafındaki parçalar hareket eden eğlenceli bir altlık. Silk filamentle çok parlak duruyor.",
+      "link": "",
+      "foto": "img/hareketli-altlik.jpg"
+    },
+    {
+      "id": "dalgali-cuzdan",
+      "ad": "Dalgalı kartlık cüzdan",
+      "kategori": "Cüzdan",
+      "renk": "Mavi, gri, bej, yeşil",
+      "not": "İnce, dalga desenli kartlık. Arkasındaki çentiklerden kartlar kolayca itilip çıkarılıyor.",
+      "link": "",
+      "foto": "img/dalgali-cuzdan.jpg"
+    },
+    {
+      "id": "lale-buketi",
+      "ad": "Lale buketi ve vazo",
+      "kategori": "Hediye",
+      "renk": "Kırmızı, pembe ve sarı laleler, krem vazo",
+      "not": "Hiç solmayan lale buketi, vazosuyla birlikte. Masaya ya da rafa çok yakışır.",
+      "link": "",
+      "foto": "img/lale-buketi.jpg"
+    },
+    {
+      "id": "onluk-kalemlik",
+      "ad": "Doktor önlüğü kalemlik",
+      "kategori": "Kalemlik",
+      "renk": "Pembe",
+      "not": "Steteskoplu, kalp rozetli ve isim kartlı önlük şeklinde kalemlik. Doktor ve hemşirelere güzel bir hediye.",
+      "link": "",
+      "foto": "img/onluk-kalemlik.jpg"
+    },
+    {
       "id": "basparmak-kablo-2",
       "ad": "Başparmak kablo tutucu, renkli set",
       "kategori": "Kablo tutucu",
