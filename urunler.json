@@ -2,6 +2,24 @@
   "whatsapp": "905061522468",
   "urunler": [
     {
+      "id": "fidget-yuzuk",
+      "ad": "Dönen fidget yüzük",
+      "kategori": "Oyuncak",
+      "renk": "Beyaz",
+      "not": "Lastik desenli, parmakta dönen fidget yüzük. Stres atıp elle oynamak için.",
+      "link": "",
+      "foto": "img/fidget-yuzuk.jpg"
+    },
+    {
+      "id": "kablo-sarici",
+      "ad": "Spiral kablo sarıcı",
+      "kategori": "Kablo tutucu",
+      "renk": "Beyaz",
+      "not": "Şarj kablosunu içine sarıp toplayan, spiral desenli yuvarlak kablo sarıcı. Çantada kablo karışmaz.",
+      "link": "",
+      "foto": "img/kablo-sarici.jpg"
+    },
+    {
       "id": "hareketli-altlik",
       "ad": "Hareketli kupa altlığı",
       "kategori": "Bardak altlığı",
